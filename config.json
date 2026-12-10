@@ -1,0 +1,32 @@
+{
+    "headers" : {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:157.0) Gecko/20100101 Firefox/157.0",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Content-Type": "application/json",
+        "RequestVerificationToken": "",
+        "Cookie": ""
+    },
+    "attempt_json_data": {
+        "PackEntryId": 59524677,
+        "Nonce": 0,
+        "IsInteractiveMode": false,
+        "Answer": ""
+    },
+    "confidence_json_data": {
+        "ConfidenceLevel":3,
+        "PackEntryId":59524677,
+        "IsInteractiveMode": false,
+        "DeckMode":1,
+        "CardsRemaining":1
+    },
+    "get_term_data":{
+        "cardFilter":{
+        "happy":false,
+        "meh":false,
+        "sad":false,
+        "unassessed":false},
+        "isInteractiveMode":false,
+        "deckMode":	1,
+        "targetedTopicId":2495
+    }
+}
