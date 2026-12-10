@@ -8,8 +8,8 @@ import os
 from parsecurl import parse_curl
 from parsehtml import parse_html
 
-
-conn = http.client.HTTPSConnection('smartrevise.online')
+with open("tutorials.txt", "r") as f:
+    curlTutorial = f.readlines()[0]
 
 with open("config.json", "r") as f:
     configData = json.load(f)
@@ -24,9 +24,11 @@ if os.path.exists("curldata.txt"):
         headers["cookie"], headers["RequestVerificationToken"] = parse_curl(f)
 else: 
     with open("curldata.txt", "w") as f: 
-        f.write("Replace this file with your curl data.")
+        f.write("Replace this text with your curl request data.")
+        print(curlTutorial)
         exit()
 
+conn = http.client.HTTPSConnection('smartrevise.online')
 
 # Request to get course flashcard data
 
@@ -84,8 +86,6 @@ for flashcard in parsedHTML:
     body = response.read()
 
     print(f"Status: {response.status}")
-    
-
     
     time.sleep(3)
 

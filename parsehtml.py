@@ -26,4 +26,9 @@ def parse_html(rawHTML):
         }
         cleanJsonList.append(cleanItem)
 
+    print(len(cleanJsonList))
+
+    #with open("trimmed.json", "w") as f: json.dump(trimmedJson, f, indent=1)
+    #with open("cleanlist.json", "w") as f: json.dump(cleanJsonList, f, indent=1)
+
     return cleanJsonList

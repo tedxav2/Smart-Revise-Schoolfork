@@ -21,12 +21,12 @@
     },
     "get_term_data":{
         "cardFilter":{
-        "happy":false,
+        "happy":true,
         "meh":false,
         "sad":false,
         "unassessed":false},
         "isInteractiveMode":false,
         "deckMode":	1,
-        "targetedTopicId":2495
+        "targetedTopicId":2455
     }
 }
