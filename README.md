@@ -4,6 +4,10 @@ This code is adapted from my previous Smart Revise quiz section code, but modifi
 I will eventually be adding support for the other Smart Revise sections.
 Please post any issues you find on the issues page of this project!
 
+What does it do right now?
+• Grabs the data of all of the flashcards on your course (or from topics you specify) from smartrevise
+
+• Completes them all with a confidence rating of 3 (or whatever you specify)
 
 ## Tutorials
 
@@ -16,14 +20,20 @@ How to get your curl request data from Smart Revise: Go to https://smartrevise.o
 ### Flashcards
 • Main user input menu for task choice (CLI, GUI is far off because I am terrible at tkinter)
 
+
 • Add automatic/opt-in topic fetching (More HTML parsing)
+
 • Add tutorials on how to change topic/confidence level/card selection mode
+
 • Add manual answering mode for LEGITIMATE(ew) flashcard completion
+
 
 • Possibly custom flashcard playlists? 1upping craig and dave would be crazy
 
 ### Other Priorities
 • Quiz
+
 • Advance
+
 ^Both coming after flashcards have been perfected^
 
