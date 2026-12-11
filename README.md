@@ -22,8 +22,8 @@ How to get your curl request data from Smart Revise: Go to https://smartrevise.o
 
 • Possibly custom flashcard playlists? 1upping craig and dave would be crazy
 
-\------
-## Quiz
-## Advance
-Both coming after flashcards have been perfected
-\------
+### Other Priorities
+• Quiz
+• Advance
+^Both coming after flashcards have been perfected^
+
