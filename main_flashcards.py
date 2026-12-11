@@ -1,10 +1,9 @@
 import http.client
 import json
-import gzip
 import time
-import brotli
 import os
 
+from decompress_types import decompress_response_content
 from parsecurl import parse_curl
 from parsehtml import parse_html
 
@@ -37,15 +36,8 @@ conn.request(
         headers)
 
 response = conn.getresponse()
-body = response.read()
-print(body)
+body = decompress_response_content(response)
 
-
-# Not sure why Brotli is sometimes used and sometimes not! Please let me know if you have any ideas
-try: body = brotli.decompress(body)
-except: print("Brotli decompression failed! Assuming response is raw HTML")
-
-body = str(body).strip("\n").strip("\r")
 parsedHTML = parse_html(body)
 
 # --------------------------
@@ -69,13 +61,8 @@ for flashcard in parsedHTML:
         headers)
     
     response = conn.getresponse()
-    body = response.read()
-
-    # Same issue as above but with gzip this time? Might be due to req headers accepting other encodings but the response seems to not care about that.
-    try: body = gzip.decompress(body)
-    except: print("Gzip decompression failed! Assuming response is raw HTML")
-
-    bodyDict = json.loads(body.decode())
+    body = decompress_response_content(response)
+    bodyDict = json.loads(body)
 
     print(f"Status: {response.status}")
 
@@ -98,8 +85,8 @@ for flashcard in parsedHTML:
     
     response = conn.getresponse()
 
-    # Nothing useful in this response content so no point in reading it
-    # body = response.read()
+    # Read response to allow for next request to be sent (otherwise connection is closed)
+    body = response.read()
 
     print(f"Status: {response.status}")
     time.sleep(3)
