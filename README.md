@@ -1,5 +1,12 @@
-Python tools for https://smartrevise.online
-This code is adapted from my previous Smart Revise quiz section code, but modified to complete flashcards and made a lot easier to work with in the future.
+# Python tools for https://smartrevise.online
+This code is adapted from my previous Smart Revise quiz section code, but modified to complete flashcards and made a lot easier to initially set up and to work with in the future.
 
 I will eventually be adding support for the other Smart Revise sections.
 Please post any issues you find on the issues page of this project!
+
+
+## Tutorials
+
+### cURL data grabbing
+
+How to get your curl request data from Smart Revise: Go to https://smartrevise.online, and go to the flashcards section. Open devtools with f12, ctrl+shift+i or by right clicking and pressing "Inspect", then navigate to the "Network" tab. Then, complete a flash card. A 2 new requests should pop up, both with the display "100". Right click one of these requests, and press Copy -> Copy as cURL. Paste the cURL command into the new curldata.txt file in this folder.

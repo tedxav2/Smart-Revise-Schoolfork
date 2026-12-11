@@ -34,7 +34,7 @@ def parse_curl(curlFile):
             requestVerificationToken = header.lstrip("requestverificationtoken: RequestVerificationToken: " )
 
     try:
-        return cookie, requestVerificationToken
+        return cookie.strip(), requestVerificationToken.strip()
     
     except:
         print("cURL parse failed, please check that your curldata.txt is correct!")
